@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif !important;
+  letter-spacing: 1px !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+  color: #1f2937;
+}
+
+code {
+  font-family: 'DM Sans', monospace;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.bgt {
+  background-color: #f2f4f5;
+}
+
+.entirebg {
+  background-color: white; 
+}
+.curvedarea {
+  width: 300px;
+  height: 500px;
+  border-radius: 50% 0 0 50% / 50% 0 0 50%;
+  padding-left: 40px;
+}
+
+.ent {
+  background-image: url("https://img.freepik.com/premium-vector/vector-illustration-gear-wheelhitech-digital-technology-engineeringbackground_542898-815.jpg?semt=ais_hybrid&w=740&q=80");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.txtpart {
+  color: #0f172a;
+}
+
+
+
+
+
